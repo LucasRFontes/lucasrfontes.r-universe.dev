@@ -4,5 +4,9 @@
     "package": "dtsus",
     "url": "https://github.com/LucasRFontes/dtsus",
     "branch": "*release"
+  },
+  {
+    "package": "read.dbc",
+    "url": "https://github.com/danicat/read.dbc"
   }
 ]
